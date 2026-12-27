@@ -1,0 +1,40 @@
+:root { color-scheme: dark; font: 1rem/1.6 system-ui, sans-serif; background: #0a0a0a; }
+body { margin: 0; color: white; }
+a { color: inherit; text-decoration: none; }
+
+.compass { position: fixed; inset: 0; overflow: hidden; touch-action: none; }
+.compass svg { position: absolute; inset: 0; margin: auto; width: min(100vw, 100vh); height: min(100vw, 100vh); overflow: visible; fill: #1c1c1c; }
+text { fill: white; }
+.light { fill: #3a3a3a; }
+.compass .ticks { fill: none; stroke: white; stroke-width: 2; stroke-dasharray: 0.4 4.6; transform: rotate(-0.2deg); }
+.compass .major { stroke-width: 4; stroke-dasharray: 1 29; transform: rotate(-0.5deg); }
+.compass text { font: 7.5px Georgia, serif; text-anchor: middle; }
+.compass .letter { font-size: 12px; font-weight: 700; }
+.compass .area { fill: transparent; }
+.compass a { outline: none; }
+.compass g, .compass path, .compass text { transition: 0.3s ease-out; }
+.aimed path { fill: #131313; }
+.aimed .light { fill: #1d1d1d; }
+.aimed text { fill: #555; }
+.aimed .active { transform: scale(1.06); filter: drop-shadow(0 3px 3px #000); }
+.aimed .active path { fill: #888; }
+.aimed .active .light { fill: #ddd; }
+.aimed .active text { fill: white; }
+.compass .needle { pointer-events: none; will-change: transform; filter: drop-shadow(0 0 5px #000c); }
+
+h1, h2 { font-family: Georgia, serif; }
+.page { max-width: 40rem; margin: auto; padding: 2rem; }
+.page > a { font-size: 1.5rem; }
+.page > a:hover { opacity: 0.6; }
+.page:has(.globe) { margin: 0; }
+.page > a, h1, .count { position: relative; z-index: 1; mix-blend-mode: difference; }
+.count { margin: 0; pointer-events: none; }
+.label { position: fixed; z-index: 2; transform: translate(-50%, -160%); padding: 0.1rem 0.6rem; border-radius: 1rem; background: #333; font-size: 0.875rem; white-space: nowrap; pointer-events: none; }
+.label.been { background: white; color: black; box-shadow: 0 0 0 1px black; }
+.globe { position: fixed; inset: 0; width: 100vw; height: 100vh; cursor: grab; touch-action: none; }
+.photo { width: 10rem; height: 10rem; border-radius: 50%; }
+cite { font-size: 0.875rem; color: #999; }
+:is(p, cite) a { color: white; text-decoration: underline; }
+dl { display: grid; grid-template-columns: 8rem 1fr; gap: 0.25rem; margin: 2rem 0; }
+dt { color: #999; }
+dd { margin: 0; }
